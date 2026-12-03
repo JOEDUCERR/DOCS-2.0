@@ -34,3 +34,5 @@ A Hub of all my Documentation
 - [[M365&Azure]]
 - [[Websites]]
 - [[Firgade]]
+- [[PCAID]]
+- [[AI Software Development]]
