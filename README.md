@@ -35,4 +35,5 @@ A Hub of all my Documentation
 - [[Websites]]
 - [[Firgade]]
 - [[PCAID]]
-- [[AI Software Development]]
+- [[AI Software Development/AI Software Development|AI Software Development]]
+- [[Gym]]
