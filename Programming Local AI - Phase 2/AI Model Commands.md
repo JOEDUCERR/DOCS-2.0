@@ -66,3 +66,24 @@ CUDA_VISIBLE_DEVICES=0,2 /home/techlead/Documents/llama.cpp/build/bin/llama-serv
   --host 0.0.0.0 \
   --port 8001
 ```
+## Qwen3.5:9B
+```
+CUDA_VISIBLE_DEVICES=3 /home/techlead/Documents/llama.cpp/build/bin/llama-server \
+  -m /home/techlead/models/qwen3.5-9b/Qwen3.5-9B-Q4_K_M.gguf \
+  --ctx-size 8192 \
+  --gpu-layers all \
+  --flash-attn on \
+  --cache-type-k q8_0 \
+  --cache-type-v q8_0 \
+  --batch-size 512 \
+  --ubatch-size 128 \
+  --threads 4 \
+  --parallel 1 \
+  --cache-reuse 256 \
+  --jinja \
+  --alias qwen3.5-9b \
+  --host 0.0.0.0 \
+  --port 8002 \
+  --api-key-file /home/techlead/.config/llama.cpp/qwen3.5-9b.keys \
+  --no-webui
+```
