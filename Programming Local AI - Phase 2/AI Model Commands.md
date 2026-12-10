@@ -87,3 +87,11 @@ CUDA_VISIBLE_DEVICES=3 /home/techlead/Documents/llama.cpp/build/bin/llama-server
   --api-key-file /home/techlead/.config/llama.cpp/qwen3.5-9b.keys \
   --no-webui
 ```
+```
+# Key for 9B damanpreet
+cat /home/techlead/.config/llama.cpp/qwen3.5-9b.keys
+
+# test it
+curl http://20.20.20.152:8002/v1/models \
+  -H "Authorization: Bearer YOUR_API_KEY"
+```
