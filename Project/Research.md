@@ -11,3 +11,5 @@
 | Marketing        | Campaigns, SEO, analytics                        |
 | Recruitment      | Candidates, interviews, hiring pipeline          |
 ![[Connectivity.png]]
+
+![[TechStack.png]]
